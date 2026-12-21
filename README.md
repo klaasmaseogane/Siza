@@ -28,3 +28,28 @@ Siza is intended to serve communities throughout South Africa, rather than being
 ## Development Status
 
 Early development — environment setup and project foundations.
+
+
+## Development Environment Setup
+
+### Python
+- Python version: 3.15.2
+- Virtual environment: .venv
+
+### Create the virtual environment
+```powershell
+python -m venv .venv
+```
+
+### Activate the environment (Windows PowerShell)
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+```
+
+### Verify Python
+```powershell
+python --version
+python -c "import sys; print(sys.executable)"
+```
+
